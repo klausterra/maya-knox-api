@@ -1,0 +1,5 @@
+FIREBASE_PROJECT_ID: maya-knox
+CORS_ORIGINS: "https://knox.mayahome.ia.br,https://maya-knox.pages.dev,http://localhost:5173"
+FRIGATE_BASE_URL: https://frigate.hipercube.ia.br
+KNOX_INTERNAL_API_KEY: CHANGE_ME
+FRIGATE_API_KEY: CHANGE_ME
